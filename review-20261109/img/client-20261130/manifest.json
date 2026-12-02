@@ -1,0 +1,58 @@
+[
+ {
+  "file": "menu-main.webp",
+  "mobile": "m/menu-main.webp",
+  "source": "menu-1-osnovnoe.jpg",
+  "alt": "Основное меню: медальон с картофелем гриль, салат и хлебная корзина",
+  "width": 1280,
+  "height": 902
+ },
+ {
+  "file": "menu-lunch.webp",
+  "mobile": "m/menu-lunch.webp",
+  "source": "menu-2-obedy.jpg",
+  "alt": "Домашний обед: котлета с пюре, суп, салат и морс",
+  "width": 1280,
+  "height": 847
+ },
+ {
+  "file": "menu-breakfast.webp",
+  "mobile": "m/menu-breakfast.webp",
+  "source": "menu-3-zavtraki.jpg",
+  "alt": "Завтрак: яичница с колбасками и картофелем, сырники и капучино",
+  "width": 1280,
+  "height": 953
+ },
+ {
+  "file": "bar-glasses.webp",
+  "mobile": "m/bar-glasses.webp",
+  "source": "bar-1-bokaly.jpg",
+  "alt": "Бармен держит перевёрнутые бокалы",
+  "width": 1280,
+  "height": 910
+ },
+ {
+  "file": "bar-shaker.webp",
+  "mobile": "m/bar-shaker.webp",
+  "source": "bar-2-koktejl.jpg",
+  "alt": "Коктейль наливают из шейкера в бокал",
+  "width": 1280,
+  "height": 869
+ },
+ {
+  "file": "terrace-facade.webp",
+  "mobile": "m/terrace-facade.webp",
+  "source": "niz-1-terrasa-fasad.jpg",
+  "alt": "Летняя терраса ресторана «ФаСоль» с улицы",
+  "width": 1280,
+  "height": 859
+ },
+ {
+  "file": "terrace-inside.webp",
+  "mobile": "m/terrace-inside.webp",
+  "source": "niz-2-terrasa-vnutri.jpg",
+  "alt": "Летняя терраса внутри: столики, шторы и вид на сквер",
+  "width": 1280,
+  "height": 851
+ }
+]
