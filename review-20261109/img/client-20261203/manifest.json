@@ -1,0 +1,50 @@
+[
+ {
+  "file": "kids-1-kover.webp",
+  "mobile": "m/kids-1-kover.webp",
+  "source": "deti-1-kover.jpg",
+  "alt": "Детская комната «ФаСоль» с цветным ковром и игрушками",
+  "width": 1280,
+  "height": 719
+ },
+ {
+  "file": "kids-2-tv.webp",
+  "mobile": "m/kids-2-tv.webp",
+  "source": "deti-2-televizor.jpg",
+  "alt": "Детская комната с телевизором и креслами-мешками",
+  "width": 1280,
+  "height": 915
+ },
+ {
+  "file": "kids-3-bluda.webp",
+  "mobile": "m/kids-3-bluda.webp",
+  "source": "deti-3-bluda.jpg",
+  "alt": "Блюда детского меню",
+  "width": 1280,
+  "height": 808
+ },
+ {
+  "file": "kids-4-stulchik.webp",
+  "mobile": "m/kids-4-stulchik.webp",
+  "source": "deti-4-stulchik.jpg",
+  "alt": "Детский стульчик у столика в зале",
+  "width": 1280,
+  "height": 719
+ },
+ {
+  "file": "gift-certificate.webp",
+  "mobile": "m/gift-certificate.webp",
+  "source": "sertifikat.jpg",
+  "alt": "Подарочный сертификат ресторана «ФаСоль» с конвертом",
+  "width": 1280,
+  "height": 834
+ },
+ {
+  "file": "team.webp",
+  "mobile": "m/team.webp",
+  "source": "komanda.jpg",
+  "alt": "Команда ресторана «ФаСоль» у входа",
+  "width": 1023,
+  "height": 834
+ }
+]
